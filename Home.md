@@ -98,3 +98,26 @@ Durante la partida, se verá la cancha elegida, los mazos de los jugadores, un d
 Aunque este juego se basa en videojuegos ya existentes sobre tejo / hockey de aire, se diferencia del resto gracias al uso de modificadores y power-ups. Además de sus diferentes modos de juegos ya mencionados.
 
 En caso de cumplirse con lo estipulado en el alcance deseable, el modo historia, los obstáculos y los logros también serían aportes notables en comparación al resto de juegos de tejo.
+
+
+## Decisiones de diseño
+
+Se decidió por hacer una diseño de la cancha básico, con el fondo blanco, dos areas y una linea marcando la mitad de la cancha, como una de las distintas canchas que el usuario podrá elegir más adelante.
+
+
+## Explicación de las mecánicas implementadas
+
+**Movimiento**: Los jugadores cuando juegan contra la CPU y multijugador podrán moverse con el teclado(A, W, D, S). Cuando juegan en el modo 2 jugadores el de la izquierda se moverá con el teclado y el de la derecha con las flechas.
+
+**Punto**: El jugador anotará un punto cuando la pelota ingrese al area del oponente.
+
+**Tiro especial**: Cuando se llene la barra de abajo, el jugador dispondrá de un tiro especial, cuando suceda esto, el mazo del jugador se pondrá más brillante.
+
+**Barrera**: El jugador no podrá pasar con el mazo más allá de su lado de la cancha.
+
+
+## Informe de Desafíos: Una página o sección dedicada a los desafíos encontrados y cómo se solucionaron.
+
+Un desafio fue el de diseñar la cancha, ya que no nos poniamos de acuerdo en su elección, entonces decidimos hacerla lo más simple posible para poder seguir con la lógica del juego.
+
+Otro desafio fue el de las colisiones, ya que al principio no funcionaba bien y colisionaban antes de chocar con la pared. Teniamos el problema de que cálculo de colisiones usaba  posicionX/posicionY como si fueran el centro, pero era la esquina superior izquierda. Hasta que nos dimos cuenta y corregimos usando siempre el centro del disco para las colisiones, y que posicionX/posicionY representen el centro, no la esquina. 
