@@ -116,7 +116,7 @@ Se decidió por hacer una diseño de la cancha básico, con el fondo blanco, dos
 **Barrera**: El jugador no podrá pasar con el mazo más allá de su lado de la cancha.
 
 
-## Informe de Desafíos: Una página o sección dedicada a los desafíos encontrados y cómo se solucionaron.
+## Informe de Desafíos
 
 Un desafio fue el de diseñar la cancha, ya que no nos poniamos de acuerdo en su elección, entonces decidimos hacerla lo más simple posible para poder seguir con la lógica del juego.
 
