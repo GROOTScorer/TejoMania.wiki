@@ -118,6 +118,6 @@ Se decidió por hacer una diseño de la cancha básico, con el fondo blanco, dos
 
 ## Informe de Desafíos
 
-Un desafio fue el de diseñar la cancha, ya que no nos poniamos de acuerdo en su elección, entonces decidimos hacerla lo más simple posible para poder seguir con la lógica del juego.
+Un desafío fue el de diseñar la cancha, ya que no había acuerdo en su elección, entonces se decidió hacerla lo más simple posible para poder seguir con la lógica del juego.
 
-Otro desafio fue el de las colisiones, ya que al principio no funcionaba bien y y el disco colisionaba antes de chocar con la pared. Teníamos el problema de que cálculo de colisiones usaba  posicionX/posicionY como si fueran el centro, pero era la esquina superior izquierda. Hasta que nos dimos cuenta y corregimos usando siempre el centro del disco para las colisiones, y que posicionX/posicionY representen el centro, no la esquina. 
+Otro desafío fue el de las colisiones, ya que al principio no funcionaba bien y y el disco colisionaba antes de chocar con la pared. El problema era que el cálculo de colisiones usaba posicionX/posicionY como si fueran el centro, pero era la esquina superior izquierda. Hasta que se entendió el problema y se corrigió usando siempre el centro del disco para las colisiones, y que posicionX/posicionY representen el centro, no la esquina.
